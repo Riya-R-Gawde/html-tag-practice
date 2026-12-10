@@ -1,0 +1,626 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tag Practice</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>HTML Tag Practice</h1>
+        <p>A collection of HTML tags and concepts I have learned and practised.</p>
+
+        <nav>
+            <a href="#text-formatting">Text Formatting</a>
+            <a href="#links-images">Links & Images</a>
+            <a href="#lists">Lists</a>
+            <a href="#tables">Tables</a>
+            <a href="#forms">Forms</a>
+            <a href="#semantic">Semantic Tags</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SECTION 1: HEADINGS AND TEXT FORMATTING -->
+
+        <section id="text-formatting">
+
+            <h2>1. Headings and Text Formatting</h2>
+
+            <h1>Heading 1</h1>
+            <h2>Heading 2</h2>
+            <h3>Heading 3</h3>
+            <h4>Heading 4</h4>
+            <h5>Heading 5</h5>
+            <h6>Heading 6</h6>
+
+            <p>This is a normal paragraph using the p tag.</p>
+
+            <p><b>Bold text using b</b></p>
+            <p><strong>Important text using strong</strong></p>
+            <p><i>Italic text using i</i></p>
+            <p><em>Emphasized text using em</em></p>
+            <p><u>Underlined text using u</u></p>
+            <p><mark>Highlighted text using mark</mark></p>
+            <p><small>Smaller text using small</small></p>
+            <p><del>Deleted text using del</del></p>
+            <p><ins>Inserted text using ins</ins></p>
+
+            <p>Water formula: H<sub>2</sub>O</p>
+            <p>Mathematical expression: x<sup>2</sup> + y<sup>2</sup></p>
+
+            <p>
+                The <abbr title="HyperText Markup Language">HTML</abbr>
+                abbreviation uses the abbr tag.
+            </p>
+
+            <p>
+                <q>Practice makes progress.</q>
+                - A quotation using q.
+            </p>
+
+            <blockquote>
+                HTML provides the structure of a webpage.
+                It is the foundation of web development.
+            </blockquote>
+
+            <p>
+                <cite>Introduction to HTML</cite> is an example of cited text.
+            </p>
+
+            <p>
+                Inline code: <code>console.log("Hello World");</code>
+            </p>
+
+            <p>
+                Keyboard input: Press <kbd>Ctrl + S</kbd> to save a file.
+            </p>
+
+            <pre>
+This is preformatted text.
+     Spaces and line breaks
+         are preserved.
+            </pre>
+
+            <p>
+                Output example: <samp>File saved successfully!</samp>
+            </p>
+
+            <hr>
+
+            <!-- Older tags studied:
+                 <big> and <tt> are obsolete in HTML5.
+                 Use CSS font-size and monospace font-family instead.
+            -->
+
+        </section>
+
+
+        <!-- SECTION 2: LINKS AND IMAGES -->
+
+        <section id="links-images">
+
+            <h2>2. Links and Images</h2>
+
+            <h3>Hyperlink</h3>
+
+            <a href="https://www.google.com" target="_blank">
+                Visit Google
+            </a>
+
+            <h3>Image</h3>
+
+            <img
+                src="./life.jpg"
+                alt="My practice image"
+                width="150"
+                height="150"
+            >
+
+            <h3>Image as a Link</h3>
+
+            <a href="https://www.google.com" target="_blank">
+                <img
+                    src="./life.jpg"
+                    alt="Click to visit Google"
+                    width="100"
+                    height="100"
+                >
+            </a>
+
+        </section>
+
+
+        <!-- SECTION 3: LISTS -->
+
+        <section id="lists">
+
+            <h2>3. Lists in HTML</h2>
+
+            <h3>Ordered List</h3>
+
+            <ol type="a" start="5">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+            </ol>
+
+            <h3>Unordered List</h3>
+
+            <ul>
+                <li>Frontend Development</li>
+                <li>Backend Development</li>
+                <li>Database</li>
+            </ul>
+
+            <h3>Nested List</h3>
+
+            <ul>
+                <li>Programming Languages
+                    <ul>
+                        <li>Java</li>
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </li>
+
+                <li>Web Technologies
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                </li>
+            </ul>
+
+        </section>
+
+
+        <!-- SECTION 4: TABLES -->
+
+        <section id="tables">
+
+            <h2>4. Tables in HTML</h2>
+
+            <h3>Basic Table</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Heading 1</th>
+                        <th>Heading 2</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Column 1</td>
+                        <td>Column 2</td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2">Merged Columns</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Table with Rowspan and Colspan</h3>
+
+            <table>
+                <tr>
+                    <th>Column 1</th>
+                    <th>Column 2</th>
+                    <th>Column 3</th>
+                </tr>
+
+                <tr>
+                    <td rowspan="2">Merged Rows</td>
+                    <td colspan="2">Merged Columns</td>
+                </tr>
+
+                <tr>
+                    <td>Row 3</td>
+                    <td>Row 3</td>
+                </tr>
+            </table>
+
+        </section>
+
+
+        <!-- SECTION 5: FORMS -->
+
+        <section id="forms">
+
+            <h2>5. HTML Forms</h2>
+
+            <form id="registration-form">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Enter your name:</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Your name"
+                        required
+                    >
+
+                    <label for="email">Enter your email:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Your email"
+                    >
+
+                    <label for="experience">Years of experience:</label>
+                    <input
+                        type="number"
+                        id="experience"
+                        name="experience"
+                        min="0"
+                    >
+
+                    <label for="password">Enter your password:</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                    >
+
+                    <label for="birthdate">Birthdate:</label>
+                    <input
+                        type="date"
+                        id="birthdate"
+                        name="birthdate"
+                    >
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Gender</legend>
+
+                    <label>
+                        <input type="radio" name="gender" value="female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="male">
+                        Male
+                    </label>
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Skills</legend>
+
+                    <label>
+                        <input type="checkbox" name="skills" value="html">
+                        HTML
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills" value="css">
+                        CSS
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills" value="javascript">
+                        JavaScript
+                    </label>
+                </fieldset>
+
+
+                <div class="form-buttons">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Clear</button>
+                </div>
+
+            </form>
+
+
+            <h3>Textarea</h3>
+
+            <form>
+                <label for="comments">Enter your comments:</label>
+
+                <textarea
+                    id="comments"
+                    name="comments"
+                    rows="4"
+                    cols="30"
+                    maxlength="100"
+                    placeholder="Write something..."
+                ></textarea>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Clear</button>
+            </form>
+
+
+            <h3>Single Select Dropdown</h3>
+
+            <form>
+                <label for="parts-of-speech">Select an option:</label>
+
+                <select id="parts-of-speech" name="parts_of_speech">
+                    <option value="noun">Noun</option>
+                    <option value="pronoun" selected>Pronoun</option>
+                    <option value="verb">Verb</option>
+                    <option value="adjective">Adjective</option>
+                </select>
+            </form>
+
+
+            <h3>Multiple Select Dropdown</h3>
+
+            <form>
+                <label for="languages">Select languages:</label>
+
+                <select id="languages" name="languages" multiple>
+                    <option value="java">Java</option>
+                    <option value="python">Python</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="cpp">C++</option>
+                </select>
+
+                <p>Hold Ctrl (Windows) while clicking to select multiple options.</p>
+            </form>
+
+        </section>
+
+
+        <!-- SECTION 6: PRODUCT FILTER FORM -->
+
+        <section id="product-filter">
+
+            <h2>6. Product Filter Form</h2>
+
+            <p>A practical example combining different HTML form elements.</p>
+
+            <form action="/products" method="get">
+
+                <fieldset>
+                    <legend>Search</legend>
+
+                    <label for="search-query">Search products:</label>
+
+                    <input
+                        type="search"
+                        id="search-query"
+                        name="q"
+                        placeholder="Search items..."
+                    >
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Categories</legend>
+
+                    <details>
+                        <summary>Select Categories</summary>
+
+                        <label>
+                            <input type="checkbox" name="category[]" value="electronics">
+                            Electronics
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="category[]" value="clothing">
+                            Clothing
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="category[]" value="home">
+                            Home & Kitchen
+                        </label>
+                    </details>
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Price Range</legend>
+
+                    <label for="max-price">Maximum Price:</label>
+
+                    <input
+                        type="range"
+                        id="max-price"
+                        name="max_price"
+                        min="0"
+                        max="100"
+                        value="70"
+                    >
+
+                    <output id="price-output">70</output>
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Customer Rating</legend>
+
+                    <label>
+                        <input type="radio" name="min_rating" value="4">
+                        4 Stars & Up
+                    </label>
+
+                    <label>
+                        <input type="radio" name="min_rating" value="3">
+                        3 Stars & Up
+                    </label>
+
+                    <label>
+                        <input type="radio" name="min_rating" value="0" checked>
+                        All Ratings
+                    </label>
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Sort By</legend>
+
+                    <select name="sort" id="sort-by">
+                        <option value="featured">Featured</option>
+                        <option value="price_asc">Price: Low to High</option>
+                        <option value="price_desc">Price: High to Low</option>
+                        <option value="newest">Newest Arrivals</option>
+                    </select>
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Availability</legend>
+
+                    <label>
+                        <input type="checkbox" name="in_stock" value="1">
+                        In Stock Only
+                    </label>
+                </fieldset>
+
+
+                <button type="submit">Apply Filters</button>
+                <button type="reset">Clear All</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- SECTION 7: DETAILS AND SUMMARY -->
+
+        <section id="semantic">
+
+            <h2>7. Details and Summary Tags</h2>
+
+            <details>
+                <summary>Select your favourite framework</summary>
+
+                <ul>
+                    <li>React</li>
+                    <li>Vue</li>
+                    <li>Angular</li>
+                </ul>
+            </details>
+
+            <h3>Dropdown with Selected Tags</h3>
+
+            <div class="wrapper">
+
+                <select id="myDropdown">
+                    <option value="" selected disabled>
+                        Select options...
+                    </option>
+
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="Python">Python</option>
+                </select>
+
+                <div
+                    id="selectedContainer"
+                    class="selected-container"
+                ></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 8: ARTICLE AND ASIDE -->
+
+        <section id="article-section">
+
+            <h2>8. Article and Aside Tags</h2>
+
+            <article>
+
+                <h3>My Visit to Epcot Center</h3>
+
+                <p>
+                    My family and I visited The Epcot Center this summer.
+                    The weather was nice, and Epcot was amazing!
+                    I had a great time with my family.
+                </p>
+
+                <aside>
+                    <h4>About Epcot</h4>
+
+                    <p>
+                        The Epcot Center is a theme park at Walt Disney World
+                        Resort featuring exciting attractions, international
+                        pavilions and seasonal special events.
+                    </p>
+                </aside>
+
+                <p>More information about the visit...</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- SECTION 9: RANGE INPUT -->
+
+        <section id="range-input">
+
+            <h2>9. Range Input</h2>
+
+            <label for="volume">Volume:</label>
+
+            <input
+                type="range"
+                id="volume"
+                min="30"
+                max="100"
+                value="50"
+                step="1"
+            >
+
+            <output id="volume-output">50</output>
+
+        </section>
+
+
+        <!-- SECTION 10: PARAGRAPH PRACTICE -->
+
+        <section id="paragraph-practice">
+
+            <h2>10. Paragraph Practice</h2>
+
+            <p>
+                A paragraph is a self-contained section of writing made up
+                of one or more connected sentences that focuses on a single
+                main idea or topic.
+            </p>
+
+            <p>
+                Visually, it usually starts on a new line with a blank line
+                separating it from the text around it.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <hr>
+        <p>HTML Tag Practice | Created for learning and practice.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
